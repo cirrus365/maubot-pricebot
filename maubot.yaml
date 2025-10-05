@@ -1,0 +1,14 @@
+maubot: 0.1.0
+id: org.jobmachine.financebot
+version: 1.0.0
+license: MIT
+modules:
+- financebot
+main_class: FinanceBot
+database: false
+dependencies:
+- pytz
+- yfinance
+
+extra_files:
+- base-config.yaml

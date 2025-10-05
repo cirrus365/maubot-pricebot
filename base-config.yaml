@@ -1,0 +1,9 @@
+# No API keys needed - using free public APIs
+# Stock data: Yahoo Finance API
+# Crypto data: CoinGecko API
+
+# Triggers
+stocktrigger: stonks
+cryptotrigger: hodl
+pricetrigger: price
+clocktrigger: clock
